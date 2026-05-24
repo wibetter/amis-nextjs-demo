@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   Next.js + AMIS 全局样式
+   ============================================================ */
+
+/* 页面背景 */
+body {
+  background: #f5f5f5;
+}
+
+/* AMIS 容器 */
+.amis-wrapper {
+  min-height: calc(100vh - 64px);
+}
+
+/* 导航标记 - active 状态 */
+.nav-link.active {
+  color: #1677ff;
+  font-weight: 600;
+}
+
+/* 代码块样式 */
+.code-block {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  border-radius: 6px;
+  padding: 16px;
+  overflow-x: auto;
+  font-size: 13px;
+  line-height: 1.6;
+  font-family: 'Fira Code', 'Menlo', monospace;
+}
